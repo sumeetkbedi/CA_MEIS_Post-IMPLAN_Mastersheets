@@ -1,8 +1,8 @@
 ## PARAMETERS FOR RUNNING THE MASTER CODE ##
 
 # general variables and folder paths #
-f_year = "2023"
-year = "2024"
+f_year = "2025"
+year = "2026"
 state = "CALIFORNIA"
 
 output_path = file.path("output")
@@ -19,11 +19,20 @@ ind_output_path = file.path("industry_output")
 ind_emp_path = file.path("industry_emp")
 
 econ_ind_csv = "econ indicators.csv"
+econ_c_file = "_econ_indicators_by_county.xlsx"
+econ_d_file = "_econ_indicators_by_district.xlsx"
+
 tax_res_csv = "tax results.csv"
+tax_c_file = "_tax_results_by_county.xlsx"
+
 out_ind_csv = "industry output.csv"
+out_c_file = "_industry_output_by_county.xlsx"
+
 emp_ind_csv = "industry employment.csv"
+emp_c_file = "_industry_employment_by_county.xlsx"
 
 csv_pat = "*.csv"
+xlsx_pat = ".xlsx"
 inv = "inv"
 
 ind_disp = "Industry Display"
@@ -32,11 +41,25 @@ ind_disp = "Industry Display"
 input_path = file.path("data", "raw", "inputs")
 c_file = "_cleaned_contracts.csv"
 g_file = "_cleaned_grants.csv"
+DOE = "Department of Energy"
 
-va_direct_pay_c = "_va_benefits_by_county.csv"
-va_direct_pay_d = "_va_benefits_by_district.csv"
+spay_file = "SmartPay_FY_"
+va_file = "_cleaned_va_benefits.csv"
+
+emp_file = "_direct_employment.xlsx"
+
+cd_pop_file <- "county_to_52_districts_pop_crosswalk.csv"
+
+reg_file = "regions.csv"
+
+edd_file = "09_EDD_labor_force_by_county.xlsx"
+dof_file = "07_DOF_pop_by_county.xlsx"
+
+ind_imp_file = "Industries by Impact Groupings.csv"
+
+final_file = "_input_output_data.xlsx"
 
 c_key = "8df2ad0b1d54d9a4a19c1d97bed2e94e44995571"
 state_fips = "06" 
 dist_list = "01,02,03,04,05,06,07,08,09,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52" 
-c_year = 2022
+c_year = 2024

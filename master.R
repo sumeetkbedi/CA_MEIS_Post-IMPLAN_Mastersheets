@@ -8,7 +8,7 @@ rm(list = ls(all.names = TRUE))
 
 ## Load Libraries ##
 library(openxlsx)
-library(readxl) 
+library(readxl)
 library(tidyverse)
 library(censusapi)
 
@@ -18,6 +18,8 @@ source("parameters.R")
 # Load function scripts ##
 source("src/result_loop.R")
 source("src/gsub_loop.R")
+source("src/agg_county.R")
+source("src/agg_district.R")
 
 ## Combine all IMPLAN results for county and district into their respective files based on data type (4 for county, 1 for district) ##
 source("src/combine_county_results.R")
