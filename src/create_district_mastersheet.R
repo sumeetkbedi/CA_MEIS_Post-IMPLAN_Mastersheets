@@ -215,4 +215,4 @@ DistrictIOData <- full_join(DistrictIOData, dist_pop_emp) |>
 
 
 ## FINAL STEP: write data into file. All done! ##
-write.xlsx(DistrictIOData, file.path(output_path, paste0(year, "_district_input_output_data.xlsx")))
+write.xlsx(DistrictIOData, file.path(output_path, paste0(year, "_district", final_file)))

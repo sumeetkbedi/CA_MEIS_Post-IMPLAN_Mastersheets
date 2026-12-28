@@ -83,7 +83,7 @@ CountyOutputs <- CountyOutputs |>
   mutate(impact = case_when(impact == "1 - Direct" ~ "direct",
                             impact == "2 - Indirect" ~ "indirect",
                             impact == "3 - Induced" ~ "induced",
-                            TRUE ~ "total"))
+                            T ~ "total"))
 
 # Rearrange data so that each row corresponds to a county, uppercase county names, and rename and reorder columns
 CountyOutputs <- CountyOutputs |>
@@ -235,6 +235,7 @@ rm(ind_out_Regionsag)
 
 ## SHEET 3: Industries' Employment ##
 
+<<<<<<< HEAD
 # Import industry employment spreadsheet, and run same process as done above for industry output
 industry_employment <- read_xlsx(file.path(temp_path, paste0(year, emp_c_file)))
 industry_employment <- industry_employment |>
